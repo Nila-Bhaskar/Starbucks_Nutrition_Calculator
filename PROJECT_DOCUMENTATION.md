@@ -7,7 +7,7 @@ This document includes the Codex Evidence Pack for the build challenge.
 The Excel workbook contains the U.S. café menu snapshot and a working extra-shot calculator. The static website prototype is in `docs/`, with a reusable workbook-to-JSON export in `scripts/`. Browser testing, the public release, and submission links are pending.
 
 - [Project brief and source audit](README.md)
-- [Drink nutrition workbook](outputs/01a25aaa-0d65-7100-86c8-5e0ae7548269/Drink%20Nutrition.xlsx)
+- [Drink nutrition workbook](Drink%20Nutrition.xlsx)
 - [Starbucks U.S. menu feed](https://www.starbucks.com/apiproxy/v1/ordering/menu)
 
 ## Build log
