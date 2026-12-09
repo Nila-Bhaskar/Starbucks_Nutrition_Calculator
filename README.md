@@ -1,10 +1,10 @@
 # Drink Nutrition Calculator
 
-## Problem
+## Problem 
 
 When I worked as a Starbucks barista inside a Giant grocery store, customers sometimes asked how many calories were in a drink or how that number would change if they swapped the milk, ordered fewer pumps of syrup, or added espresso. I knew how to make their orders, but I couldn't reliably calculate the nutrition of a customized drink at the counter. This project gives customers a quick way to look up the standard recipe and see estimated changes when the data supports them.
 
-## Three-day build
+## Building Plan
 
 The workbook and demo use Starbucks U.S. drinks. Other markets below are research references.
 
